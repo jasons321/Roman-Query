@@ -1,0 +1,19 @@
+mast:
+  mission: "roman_wfi"
+  filters: ["F106", "F129", "F158", "F184"]
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+
+cutouts:
+  size_px: 64
+  stretch: "asinh"
+  clip_percentiles: [0.5, 99.5]
+  splits:
+    train: 0.8
+    val: 0.1
+    test: 0.1
+
+synthetic_anomalies:
+  seed: 42
+  injection_fraction: 0.02
+  classes: ["gravitational_lens", "merger", "ring_galaxy"]

@@ -1,0 +1,11 @@
+tracker: "mlflow"
+tracking_uri: "sqlite:///mlflow.db"
+artifact_location: "mlartifacts"
+experiment_name: "roman-beta-vae"
+log_models: true
+log_reconstructions_every_n_epochs: 5
+
+tags:
+  project: "roman-query"
+  mission: "roman"
+  milestone: "M0"
